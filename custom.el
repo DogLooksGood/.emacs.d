@@ -51,7 +51,8 @@
  '(corfu-preview-current 'insert)
  '(corfu-right-margin-width 0.5)
  '(custom-safe-themes
-   '("63648ff9df5830a09a2daa22b371a2c31913cb86c9a21292df5cebb6cdfff045"
+   '("bcb28ba4675accc029aeff7ed587659abc5a248503521275fa5788c006b7cd0b"
+     "63648ff9df5830a09a2daa22b371a2c31913cb86c9a21292df5cebb6cdfff045"
      "1db40cdfadf3c207549aa8ba786942a8d5671825ff3b2a51cb2b8fd93a902ee1" default))
  '(dired-dwim-target 'dired-dwim-target-recent)
  '(dired-listing-switches "-alhv --group-directories-first")
@@ -141,6 +142,7 @@
  '(transient-history-file "~/.emacs.d/.cache/transient/history.el")
  '(transient-levels-file "~/.emacs.d/.cache/transient/levels.el")
  '(transient-values-file "~/.emacs.d/.cache/transient/values.el")
+ '(typescript-ts-indent-offset 2)
  '(typescript-ts-mode-indent-offset 4)
  '(tzc-favourite-time-zones-alist
    '(("Asia/Shanghai" "Shanghai") ("UTC+0000" "UTC")
